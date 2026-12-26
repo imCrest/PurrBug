@@ -1,0 +1,4 @@
+## v2.0.0
+- Read changelogs and announcements offline from Home.
+- Adjust a friend's displayed streak from the chat list.
+- Choose how to send gallery photos and videos.
