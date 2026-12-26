@@ -1,0 +1,6 @@
+[
+  { "id": "sujal", "name": "SUJΛL", "avatar": "sujal", "role": "Lead Maintainer & Dev", "file": "devs/sujal.txt" },
+  { "id": "eternal", "name": "ΞTΞRNAL", "avatar": "eternal", "role": "Founder & Architect", "file": "devs/eternal.txt" },
+  { "id": "kaladin", "name": "ᴋᴀʟᴀᴅɪɴ", "avatar": "kaladin", "role": "Core Developer", "file": "devs/kaladin.txt" },
+  { "id": "schrodingerspet", "name": "schrodingerspet", "avatar": "schrodingerspet", "role": "Developer", "file": "devs/schrodingerspet.txt" }
+]
