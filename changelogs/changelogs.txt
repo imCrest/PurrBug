@@ -1,4 +1,7 @@
 ## v2.0.0
-- Read changelogs and announcements offline from Home.
-- Adjust a friend's displayed streak from the chat list.
+### Sujal | sujal | Lead Maintainer & Dev
+- Read release notes by developer and view cached updates offline.
+- Adjust a friend's displayed streak from the chat list. Longer counts fit in profile and streak pills.
+- Open a prefilled bug report from Logs and copy sanitized logs.
+- Meet Classic Genius and Harry Kem in About.
 - Choose how to send gallery photos and videos.
