@@ -1,206 +1,248 @@
-## v2.0.0
-- Feat - Browse device and cloud media in Gallery
-- Feat - Group Gallery photos and videos by date
+## v2.0.0-BF
+- Feat - Choose from 18 icons in the App Icon Switcher
+- Feat - Watch Nokia’s pixel handshake intro with chime, targeting 120 FPS
+- Feat - Enable AWS Cloud Auto-Backup for instant full config.json sync
+- Feat - Exclude sensitive settings and saved locations from config.json backups
+- Feat - Opt into encrypted Koofr login sync across devices
+- Feat - Reset your vault password by Telegram OTP without losing backups
+- Feat - Remotely revoke builds flagged for leaks or unusual multi-device activity
+- Feat - Switch to a true black (#000000) AMOLED theme
+- Feat - Follow illustrated steps through Editorial Liquid Glass onboarding
+- Feat - See your name on the new About hero card
+- Feat - Toggle Media Visibility for new downloads in your phone’s gallery
+- Feat - Keep Snapchat identities anonymous in always-on ALIVE status reports
+- Feat - Limit build-linked ALIVE reports to once every 24 hours
+- Feat - Show an S3 Liquid Rim warning for invalid signatures
+- Feat - Watch installation logs stream through the Patcher terminal
+- Feat - Track live mapper progress by percentage
+- Feat - Read private distribution rules in the License & Terms dialog
+- Feat - Sync the Home spoiler and per-developer changelogs from GitHub
+- Feat - Filter changelogs by developer, version, or category
+- Feat - Browse device and cloud media together in Purrfect Gallery
 - Feat - Collect Tasks downloads automatically in Gallery
-- Feat - Import device photos and videos into Gallery
-- Feat - Back up downloads automatically to Koofr
-- Feat - Connect to WebDAV folders over HTTPS
-- Feat - Test WebDAV connections before saving credentials
-- Feat - Encrypt cloud credentials on the device
-- Feat - Distinguish local, backed-up, and cloud-only files
-- Feat - Upload files individually or in batches
-- Feat - Track upload progress and pending backups
-- Feat - Watch local and cloud videos fullscreen
+- Feat - Automatically back up Tasks downloads to Koofr
+- Feat - Send multiple Gallery items as separate snaps
+- Feat - Attach Snapchat lenses to outgoing Gallery snaps
+- Feat - Preview lens names and creators before sending
+- Feat - Choose lenses by link, UUID, or numeric ID
+- Feat - Play local and cloud videos fullscreen
 - Feat - Pan and zoom photos up to 6×
+- Feat - Import device photos and videos into Gallery
+- Feat - Group Gallery photos and videos by date
+- Feat - Distinguish local, backed-up, and cloud-only files
+- Feat - Upload individual files or entire batches
+- Feat - Track upload progress and pending backups
 - Feat - Save cloud originals to device storage
+- Feat - Share downloads directly from Tasks
+- Feat - Keep hidden downloads accessible in Purrfect Gallery and Tasks
 - Feat - Remove imported items without deleting originals
 - Feat - Delete downloaded and cloud copies independently
 - Feat - Clear cached previews without deleting cloud originals
+- Feat - Connect to WebDAV folders over HTTPS
+- Feat - Test WebDAV connections before saving credentials
+- Feat - Encrypt cloud credentials on your device
 - Feat - Disconnect cloud accounts without losing remote files
-- Feat - Customize each friend’s displayed streak locally
-- Feat - Set exact counts or relative streak offsets
-- Feat - Edit streaks directly from the chat feed
+- Feat - Customize each friend’s displayed streak locally from chat
+- Feat - Set exact streak counts or relative offsets
 - Feat - Reset streaks to Snapchat’s actual counts
 - Feat - Sort Social friends by displayed streak length
 - Feat - Show adjusted streaks during bulk recipient selection
-- Feat - Choose a folder for local backups
-- Feat - Back up selected settings automatically
-- Feat - Restore streaks when reconnecting a backup folder
-- Feat - Restore display and messaging preferences on demand
-- Feat - Separate backups by verified user hash
-- Feat - Attach Snapchat lenses to outgoing Gallery snaps
-- Feat - Accept lens links, UUIDs, and numeric IDs
-- Feat - Preview lens names and creators before sending
-- Feat - Send multiple Gallery items as separate snaps
-- Feat - Show bot responses in chat previews
-- Feat - Add experimental emoji reactions and chat menus
-- Feat - Select 10%, 25%, or 50% of recipients
-- Feat - Block multiple friends in one action
-- Feat - Clear friend and group feeds separately
-- Feat - Notify when friends deactivate or delete accounts
-- Feat - Jump between story snaps using navigation arrows
-- Feat - Scrub to any snap within a story
+- Feat - Restore custom streaks when reconnecting a backup folder
+- Feat - Jump between story snaps with navigation arrows
+- Feat - Scrub straight to any snap in a story
 - Feat - Copy story captions with a tap
+- Feat - Collapse story controls into a single button
 - Feat - Save cached stories directly from Social
-- Feat - Show original usernames for Spotlight creators
-- Feat - Show Spotlight posting dates and times
+- Feat - Show Spotlight creators’ original usernames and posting times
+- Feat - Record video at up to 50 Mbps
+- Feat - Capture 320 kbps audio at 48 kHz
 - Feat - Toggle hardware echo cancellation for recorded calls
 - Feat - Filter background noise from call recordings
-- Feat - Hide Snapchat controls using a draggable picker
-- Feat - Hide elements without stable resource IDs
-- Feat - Review hidden elements and restore them individually
-- Feat - Restore all hidden controls at once
+- Feat - Hide Snapchat controls with a draggable picker
+- Feat - Hide elements even without stable resource IDs
+- Feat - Restore hidden controls individually or all at once
+- Feat - Block multiple friends in one action
+- Feat - Clear friend and group feeds separately
+- Feat - Get notified when friends deactivate or delete accounts
+- Feat - Select 10%, 25%, or 50% of recipients
+- Feat - Show bot replies in chat previews
+- Feat - Try experimental emoji reactions and chat menus
+- Feat - Hold the chat header button to close selected apps
 - Feat - Choose specific models for randomized device profiles
 - Feat - Inspect generated device, network, and regional details
 - Feat - Request fresh device profiles from Features
 - Feat - Track queued and opened snaps in Tasks
 - Feat - Reset Auto Open statistics from Tasks
 - Feat - Search logged chats by name or ID
-- Feat - Add animated water backdrops and frosted navigation
+- Feat - Pair animated water backdrops with frosted navigation
 - Feat - Flip the Home card to read announcements
-- Feat - Add a Donate shortcut to Home
+- Feat - Replay your personalized welcome from Look & Feel
+- Feat - Show your Telegram avatar on Welcome and About
+- Feat - Adjust glass blur strength in real time
+- Feat - Switch between dynamic, monochrome, and custom palettes
+- Feat - Set custom accent colors with hex codes
+- Feat - Choose standard, medium, or high contrast
+- Feat - Follow system appearance or select light or dark mode
+- Feat - Control animations and haptics in Look & Feel
 - Feat - Preview features with illustrated examples
 - Feat - Flag unstable features and account risks
-- Feat - Choose system, light, dark, or AMOLED themes
-- Feat - Switch between dynamic, monochrome, and custom palettes
-- Feat - Set custom accent colors using hex codes
-- Feat - Choose standard, medium, or high contrast
-- Feat - Adjust glass blur strength in real time
-- Feat - Control animations and haptics alongside appearance settings
-- Feat - Replay the personalized welcome from Settings
-- Feat - Personalize Welcome with names, taglines, and snowfall
-- Feat - Reopen setup and patching from Settings
-- Feat - Download and patch standalone Snapchat APKs
-- Feat - Copy installation logs directly from setup
-- Feat - Block launches of unverified Purrfect builds
-- Feat - Verify signed profiles and bundled avatars
-- Feat - Require a developer PIN for non-root setup
-- Feat - Bind expiring grants to users and releases
-- Feat - Detect modified app code and native libraries
-- Feat - Encrypt saved developer access grants
-- Feat - Show local diagnostics for non-root installations
-- Feat - Report BanFree status as Raised or Fallen
-- Feat - Make the frosted status badge optional
-- Feat - Make healthy session reporting optional
+- Feat - Open Donate directly from Home
 - Feat - Prefill PurrBug reports with versions and logs
 - Feat - Copy sanitized logs for longer reports
 - Feat - Read cached announcements and release notes offline
-- Feat - Group release notes by developer with avatars
-- Feat - Open the changelog directly from About
-- Feat - Credit Classic Genius and Harry Kam
-- Feat - Reveal the Home spoiler with a tap
-- Improve - Confirm Gallery shares before opening Snapchat
-- Improve - Exclude credentials and free-text fields from backups
-- Improve - Apply send overrides to queued media
-- Improve - Show sending progress and notify on completion
-- Improve - Display snap durations in seconds before sending
-- Improve - Group story controls under one button
-- Improve - Enhance photo processing on supported devices
-- Improve - Support video encoding up to 50 Mbps
-- Improve - Support 320 kbps audio at 48 kHz
-- Improve - Update Purrfect to Material 3 Expressive
-- Improve - Arrange Home and Features in adaptive tiles
-- Improve - Pair Snapchat version with the user hash
+- Feat - Open release notes directly from Settings or About
+- Feat - Protect your cloud vault with a password or PIN
+- Feat - Lock the vault to pause automatic backups
+- Feat - Sync or restore settings on demand from AWS
+- Feat - Remove saved Koofr credentials from AWS without disconnecting locally
+- Feat - Choose a folder for automatic local settings backups
+- Feat - Restore display and messaging preferences from local backups
+- Feat - Keep local backups separate for each verified user
+- Feat - Review what ALIVE reporting shares in Account Status
+- Feat - Copy your revoked build’s ID for community support
+- Feat - Download and patch standalone Snapchat APKs
+- Feat - Copy installation logs directly from setup
+- Feat - Reopen setup and patching from Settings
+- Feat - Require a developer PIN for non-root setup
+- Feat - Bind expiring access grants to users and releases
+- Feat - Encrypt saved developer access grants
+- Feat - Verify signed profiles and bundled avatars
+- Feat - Detect modified app code and native libraries
+- Feat - Block launches of unverified Purrfect builds
+- Feat - Show local diagnostics for non-root installations
+- Feat - Show BanFree Raised or Fallen in an optional frosted badge
+- Improve - Redesign Purrfect with Material 3 Expressive
+- Improve - Cache handshake graphics for smoother animation on 120 Hz displays
+- Improve - Cache glass and background effects for smoother scrolling
+- Improve - Blur the scene behind dialogs while keeping text sharp
+- Improve - Boost contrast on configuration import and export screens
+- Improve - Make light-theme log filters and badges easier to read
+- Improve - Speed up chat feed reloads
+- Improve - Reduce startup delays by deferring message logging
+- Improve - Use less memory when opening large photos
+- Improve - Skip unnecessary chat checks when rules are empty
+- Improve - Sync large friend lists in smaller batches
+- Improve - Load only the active setup screen
+- Improve - Combine rapid settings changes into fewer AWS uploads
+- Improve - Skip automatic uploads when settings haven’t changed
+- Improve - Support restores from earlier AWS backup formats
+- Improve - Restore your Koofr auto-backup preference with your login
+- Improve - Explain cloud sign-in, permission, and connection errors
+- Improve - Arrange Home and Features in adaptive glass tiles
+- Improve - Center the Liquid Rim greeting when no avatar exists
+- Improve - Fit snow caps to the Home wordmark
+- Improve - Shrink the Home card to reduce scrolling
+- Improve - Pair the Snapchat version with your user hash
 - Improve - Move feature actions into the header
-- Improve - Match Snapchat menus, overlays, and notification colors
+- Improve - Move the Scripts shortcut to Home
+- Improve - Match Snapchat menus, overlays, and notifications to your theme
 - Improve - Redesign Social, Tasks, and Friend Tracker lists
-- Improve - Redesign script catalogs and rule editors
+- Improve - Refresh script catalogs and rule editors
+- Improve - Group sender, timestamp, and message type in Logger History
+- Improve - Redesign the Message Logger card in Settings
 - Improve - Restyle chat and Memories export dialogs
-- Improve - Make configuration preview categories expandable
-- Improve - Illustrate each step of Snapchat setup
-- Improve - Explain rooted and experimental non-root setup risks
+- Improve - Expand configuration preview categories individually
+- Improve - Group team and partner credits into cards
+- Improve - Credit Classic Genius and Harry Kam
+- Improve - Preserve existing theme and accent preferences during upgrades
+- Improve - Set default glass blur strength to 5%
+- Improve - Give the default launcher icon a pixel-art snow design
+- Improve - Confirm Gallery shares before opening Snapchat
+- Improve - Apply your send overrides to queued media
+- Improve - Show sending progress and notify you when finished
+- Improve - Display snap durations in seconds before sending
+- Improve - Sharpen photos and reduce noise on supported devices
+- Improve - Explain why media conversions fail
+- Improve - Clarify when clearing Tasks also deletes downloaded files
+- Improve - Redact credentials and email addresses from bug reports
+- Improve - Show account risks and backup precautions before installation
+- Improve - Show installed Snapchat versions in the new setup banner
+- Improve - Compare rooted and experimental non-root installation options
+- Improve - Show a four-second countdown on the BanFree guide
+- Improve - Confirm successful developer PIN verification during setup
 - Improve - Resume interrupted setup at the relevant step
 - Improve - Accept existing Snapchat installations during rooted setup
 - Improve - Recommend Snapchat 14.21.0.55 during setup
-- Improve - Show mapping progress, warnings, and retry options
+- Improve - Highlight installation errors in the terminal
+- Improve - Retry failed mapping directly from setup
 - Improve - Link signature warnings to installation help
-- Improve - Redact credentials and emails from bug reports
-- Improve - Group team and partner credits into cards
-- Improve - Explain cloud sign-in, permission, and connection errors
-- Improve - Reduce memory usage when opening large photos
-- Improve - Speed up chat feed reloads
-- Improve - Clarify media conversion errors
-- Improve - Reduce chat lag when rules are empty
-- Improve - Defer message logging to reduce startup stalls
-- Improve - Sync large friend lists in smaller batches
-- Improve - Increase contrast in configuration import summaries
-- Improve - Darken light-theme log filters and badge text
-- Improve - Cache background effects for smoother scrolling
-- Improve - Migrate existing theme and accent preferences
-- Improve - Load only the active setup screen
+- Improve - Keep signature warnings light with dark system icons
 - Improve - Suggest automatic time for certificate date errors
-- Improve - Move the Scripts shortcut to Home
-- Improve - Fit snow caps to Home wordmark lettering
-- Improve - Default glass blur strength to 5%
-- Improve - Blur the backdrop behind open dialogs
-- Improve - Use one glass surface per dialog
-- Improve - Make the Home card more compact
-- Fix - Prevent uploads from overwriting existing cloud files
-- Fix - Skip automatic reuploads after cloud deletions
-- Fix - Reject unsafe filenames and external WebDAV redirects
-- Fix - Refresh streaks immediately after feed edits
+- Fix - Prevent chat crashes on Android 10
+- Fix - Restore missing profile content on Android 10
+- Fix - Prevent startup crashes on devices with execute-only memory
+- Fix - Stop Friend Tracker crashes during feed updates
+- Fix - Prevent glass effects from crashing on unsupported shapes
+- Fix - Stop the PIN dialog from restarting non-root setup
+- Fix - Prevent freezes when reconnecting to Purrfect
+- Fix - Stop viewer buttons flickering between snaps
+- Fix - Keep collapsing headers from jumping while scrolling
+- Fix - Restore readable Snapchat debug buttons across themes
+- Fix - Prevent overlapping glass dialog frames and backgrounds
+- Fix - Fall back to monochrome when dynamic colors are unavailable
+- Fix - Refresh streaks immediately after chat feed edits
 - Fix - Keep profile and feed streak counts synchronized
 - Fix - Prevent streak offsets from applying twice
 - Fix - Fit five-digit streaks inside narrow profile badges
 - Fix - Keep streak counts visible beside truncated messages
-- Fix - Reject mismatched and oversized backup files
-- Fix - Preserve unrelated settings during configuration restores
-- Fix - Keep local streak edits when backups fail
-- Fix - Preserve selection order during batch sends
-- Fix - Prevent skipped snaps during batch sends
-- Fix - Stop overlapping batches from mixing media
+- Fix - Preserve selection order when sending multiple snaps
+- Fix - Stop batch sends from skipping snaps
+- Fix - Prevent simultaneous Gallery sends from mixing media
 - Fix - Keep messages unsaveable across multiple recipients
 - Fix - Correct false Saved-in-Chat labels on Original Media
-- Fix - Restore reliable playback for locally converted media
-- Fix - Prevent chat menus from clipping action buttons
-- Fix - Keep pinned conversations stable during feed refreshes
-- Fix - Stop endless loading in the chat feed
-- Fix - Handle empty chat feeds without crashes
-- Fix - Restore login state when returning to Snapchat
-- Fix - Prevent false friend removal notifications
-- Fix - Keep chats visible when hiding story suggestions
-- Fix - Prevent duplicate Spotlight creator buttons
-- Fix - Restore story and snap download buttons
-- Fix - Stop viewer buttons flickering between snaps
-- Fix - Prevent duplicate download icons during rapid viewing
-- Fix - Keep viewer controls out of chat feeds
-- Fix - Reposition the Mark as Seen button
+- Fix - Restore fullscreen viewing for unsaveable media albums
 - Fix - Restore missing audio in split video downloads
+- Fix - Restore playback for locally converted media
+- Fix - Prevent Black Photos from corrupting camera frames
 - Fix - Scale downloaded overlays to match video dimensions
 - Fix - Detect downloaded media formats from file contents
 - Fix - Reject empty downloads before media processing
-- Fix - Prevent Black Photos from corrupting camera frames
-- Fix - Refresh cached profiles when device models change
+- Fix - Restore story and snap download buttons
+- Fix - Prevent duplicate download icons during rapid viewing
+- Fix - Keep viewer controls out of chat feeds
+- Fix - Reposition the Mark as Seen button
+- Fix - Prevent duplicate Spotlight creator buttons
+- Fix - Stop endless loading in the chat feed
+- Fix - Handle empty chat feeds without crashing
+- Fix - Keep pinned conversations stable during feed refreshes
+- Fix - Keep chats visible when hiding story suggestions
+- Fix - Prevent chat menus from clipping action buttons
+- Fix - Restore login state when returning to Snapchat
+- Fix - Prevent false friend removal notifications
 - Fix - Match logged messages to the correct conversation
-- Fix - Prevent freezes when reconnecting to Purrfect
-- Fix - Restore features after Snapchat restarts
-- Fix - Prevent Android 10 chat crashes
-- Fix - Restore profile content on Android 10
-- Fix - Prevent Friend Tracker crashes during feed updates
-- Fix - Prevent native crashes on execute-only memory devices
-- Fix - Handle native initialization failures without crashing
+- Fix - Stop Logger History from showing stale message previews
+- Fix - Open scripts reliably in external editors
+- Fix - Correct tab spacing in Scripts and Social
+- Fix - Restore missing labels in Scripts and Tasks
+- Fix - Keep overlay badges below the status bar
+- Fix - Refresh cached profiles when device models change
+- Fix - Prevent uploads from overwriting existing cloud files
+- Fix - Skip automatic reuploads after cloud deletions
+- Fix - Reject unsafe filenames and external WebDAV redirects
+- Fix - Protect existing Koofr logins when enabling sync elsewhere
+- Fix - Protect cloud backups from automatic overwrites when unlocking
+- Fix - Reject mismatched and oversized backup files
+- Fix - Preserve unrelated settings during local configuration restores
+- Fix - Keep local streak edits when backups fail
 - Fix - Preserve settings after invalid configuration imports
 - Fix - Leave damaged Snapchat databases intact
 - Fix - Retry failed database checks without weeklong delays
-- Fix - Prevent overlapping dialog frames and backgrounds
-- Fix - Keep overlay badges below the status bar
-- Fix - Prevent glass effects crashing on unsupported shapes
-- Fix - Fall back to monochrome without dynamic colors
-- Fix - Clear failed downloads and temporary patch files
+- Fix - Restore features after Snapchat restarts
+- Fix - Handle native initialization failures without crashing
 - Fix - Resolve patched Snapchat launch failures
 - Fix - Refresh outdated mappings after Snapchat updates
+- Fix - Clear failed downloads and temporary patch files
 - Fix - Reject incomplete downloads and unexpected APK packages
 - Fix - Verify APK signatures before and after patching
 - Fix - Reject split APKs with mismatched signers
 - Fix - Preserve original APKs when patching fails
 - Fix - Skip invalid updates without replacing installed modules
 - Fix - Validate embedded module copies independently
-- Fix - Restore fullscreen viewing for unsaveable media albums
 - Remove - Replace the Scripts tab with Gallery
 - Remove - Retire Performance Mode and its configuration overrides
 - Remove - Retire legacy Aphelion theme skins
-- Remove - Drop the setup app selector
 - Remove - Drop Instagram, Reddit, and WhatsApp integrations
+- Remove - Drop the setup app selector
 - Remove - Remove the built-in AI assistant
-- Remove - Delete the unused Snapchat version check
-- Remove - Remove obsolete Home launcher initialization
+- Remove - Hide placeholder initials when profile photos are missing
+- Remove - Remove the unused Snapchat version check
