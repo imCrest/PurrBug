@@ -1,1 +1,31 @@
 ## v2.0.0-BF
+
+## v1.7.6
+- Fix - Open converted media reliably
+
+## v1.7.0
+- Feat - Export message logs for individual chats
+- Feat - Mark memory messages with an icon
+- Feat - Download media through Message Logger
+- Fix - Resolve errors when resending media
+- Fix - Repair Message Logger backup imports and log their outcomes
+
+## v1.6.9
+- Fix - Keep Performance mode disabled after restarting the app
+- Fix - Restore the interface when reopening in Max Performance mode
+
+## v1.4.5
+- Feat - Add Auto Skip
+
+## v1.4.0
+- Feat - Download story snaps in batches
+
+## v1.3.2
+- Fix - Repair the media file picker and add its mapper
+
+## v1.3.0
+- Improve - Make the PurrAura active indicator clearer
+
+## v1.2.5
+- Feat - Add a call recording interface
+- Fix - Restore hiding of audio note durations and transcripts

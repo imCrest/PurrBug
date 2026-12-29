@@ -1,1 +1,83 @@
 ## v2.0.0-BF
+
+## v1.7.0
+- Feat - Spoof follower counts
+
+## v1.6.8
+- Feat - Pause Auto Open notification updates while the screen is locked
+- Improve - Reduce disk access from every second to every five minutes
+- Improve - Reduce chat switching time from 2 seconds to 40 milliseconds
+- Improve - Move Snap Pre-Fetch to global Messaging settings
+- Improve - Simplify Auto Open notification cards by removing redundant statistics
+- Fix - Recover missed snaps with dual-thread scans of 1,000 entries
+- Fix - Correct Idle, Full Speed and Throttled labels in notifications
+- Remove - Remove the option to pause Auto Open while gaming
+
+## v1.6.6
+- Feat - Add optional snap prefetching to reduce Auto Open failures
+- Improve - Update Auto Open notifications only when session data changes
+- Improve - Save Auto Open queues every three minutes to reduce writes
+- Fix - Clear persistent notifications when Auto Open is disabled
+- Fix - Stop the looping progress bar while Auto Open monitors
+
+## v1.6.5
+- Feat - Add optional Auto Open throttling to target 40°C or lower
+- Improve - Use a native progress bar in Auto Open notifications
+- Improve - Show live queue status in Auto Open statistics
+- Fix - Correct the Announcements notification icon
+- Fix - Break Auto Open retry loops that cause overheating
+
+## v1.6.2
+- Feat - Schedule Auto Open sessions with a time picker
+- Feat - Choose which session statistics appear in Auto Open notifications
+- Feat - Show processing speed and estimated completion in Auto Open notifications
+- Improve - Reduce Auto Open heat and lag on low-end devices
+- Fix - Prevent duplicate Auto Open notifications after Snapchat closes
+- Fix - Respect conversation-specific Auto Open rules
+- Fix - Process queued snaps when Auto Open stalls in Monitoring
+- Fix - Restore Auto Open session toggles
+- Fix - Stop saving Spotlight and Stories videos as .dat files
+
+## v1.5.8
+- Feat - Support 30 Mbps video and 320 kbps/48 kHz audio
+- Feat - Add Smart Trickle with Paused, Trickle and Normal modes
+- Feat - Add four Auto Open states to preserve device responsiveness
+- Improve - Improve dynamic range and reduce noise with hardware processing
+- Improve - Speed up uploads with 1 MB socket buffers
+- Improve - Split Aphelion Tasks into Active and Scheduled tabs
+- Fix - Restore live Auto Open progress and queue status
+- Fix - Reduce excessive memory use in Auto Open queues
+- Fix - Number downloads to prevent overwrites for usernames containing periods
+- Fix - Restore the snap lock indicator across Snapchat versions
+
+## v1.5.1
+- Improve - Optimize the Aphelion Tasks layout
+
+## v1.4.8
+- Fix - Prevent theme button crashes on Android 11 and 12
+
+## v1.4.5
+- Feat - Add a video recording timer
+- Feat - Support Aphelion layouts in Friend Mutation Observer
+- Feat - Animate theme transitions
+- Fix - Disable Aphelion scrolling on Features when Aphelion is off
+- Fix - Restore completed task thumbnails in Aphelion
+- Fix - Restore the Tasks merge button when Aphelion is disabled
+- Fix - Reset Features and subpage scroll positions after closing the app
+
+## v1.4.1
+- Improve - Improve device spoofing for account creation and login
+
+## v1.4.0
+- Feat - Introduce the Aphelion theme
+- Fix - Correct the monochrome PurrfectSnap icon
+
+## v1.3.5
+- Fix - Restore media quality
+
+## v1.3.0
+- Fix - Restore Send Override for audio notes
+
+## v1.2.5
+- Feat - Add automatic mapping for Manage Friend List
+- Fix - Restore snap replay prevention and fix missed voice calls

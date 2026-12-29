@@ -1,1 +1,359 @@
 ## v2.0.0-BF
+
+## v1.7.6
+- Feat - Add Reddit support
+- Feat - Block Reddit ads
+- Feat - Spoof Reddit Premium status
+- Feat - Customize Reddit link controls
+- Feat - Customize Reddit navigation
+- Feat - Customize Reddit shelves
+- Feat - Control Reddit dialogs
+- Feat - Add a scroll-to-top button on Reddit
+- Feat - Add a new layout for importing and exporting configurations
+- Feat - Add a new viewer layout for randomized device profiles
+- Fix - Keep the Social tab from disappearing
+- Fix - Apply randomized device profiles in spoofing settings
+- Fix - Keep chats visible when Hide Story Suggestions is enabled
+- Fix - Prevent blank snaps when using filters
+- Fix - Remove all buttons from the Continuous Send notification
+- Fix - Restore unlimited pins
+- Fix - Restore the previous Auto Open engine for snaps
+
+## v1.7.1
+- Fix - Stop phantom Auto Open notifications
+- Fix - Correct Continuous Send notifications
+- Fix - Prevent chats from disappearing
+- Fix - Correct automatic selection on the Social page
+
+## v1.7.0
+- Feat - Introduce PurrfectSnap AI
+- Feat - Add an introductory app tour
+- Feat - Sort the Social tab by streak length
+- Feat - Toggle message indicators for your own snaps and groups
+- Feat - Toggle chat and snap stealth modes from the friend feed
+- Feat - Add a notification card for Continuous Send
+- Improve - Redesign log filters in the manager app
+- Improve - Realign the chat preview layout
+- Improve - Check one stable release channel daily for updates
+- Improve - Simplify expanded Auto Open notifications by removing redundant statistics
+- Improve - Load Social rules lazily to prevent large friend-list freezes
+- Improve - Cache chat suppression rules to prevent feed scrolling stutter
+- Improve - Accelerate camera and video previews with the GPU
+- Improve - Move blocking queries off the main thread across 12 pages
+- Improve - Process bridge data in the background to prevent sync freezes
+- Fix - Stabilize Snapchat+ features
+- Fix - Restore backup and recovery for spoofed device profiles
+- Fix - Make media downloads more reliable
+- Fix - Preserve Max Performance mode across app restarts
+
+## v1.6.9
+- Feat - Stop Auto Open directly from its notification
+- Feat - Filter Auto Open, download, Friend Tracker and Core logs
+- Improve - Make chat, snap and full stealth toggles easier to distinguish
+- Improve - Rewrite the Auto Open engine for better performance
+- Fix - Restore batch story downloads
+- Fix - Fix media downloads from Stories and Spotlight
+- Fix - Improve custom emoji stability
+
+## v1.6.8
+- Improve - Speed up chats, long group messages and Snap Map
+- Fix - Prevent crashes on affected devices
+- Fix - Restore ad blocking
+- Fix - Stop Snapchat from restarting while idle
+- Fix - Prevent feed flicker on affected devices
+
+## v1.6.6
+- Fix - Prevent crashes on affected devices
+- Fix - Restore snap upload quality when using Send Override
+
+## v1.6.5
+- Improve - Set Performance mode to Max by default
+- Improve - Make Snapchat run more smoothly in Performance mode
+- Fix - Prevent crashes after enabling spoofing on affected devices
+
+## v1.6.4
+- Feat - Introduce Smooth and Max Performance modes
+- Improve - Increase the default Auto Open queue size
+- Fix - Initialize Device Spoofer reliably on affected devices
+- Fix - Stop repeated user_conversation errors
+
+## v1.6.3
+- Feat - Back up and restore randomized device profiles
+- Fix - Restore content on the blank Global Settings page
+
+## v1.6.2
+- Feat - Introduce randomized device profiles
+- Feat - Show an overlay when a device profile activates
+- Feat - Customize device manufacturer and model
+- Feat - Customize device brand and product
+- Feat - Customize device hardware and board
+- Feat - Configure the combined ABI list
+- Feat - Configure separate ABI lists
+- Feat - Customize system build properties
+- Feat - Customize system locale properties
+- Feat - Customize system telephony properties
+- Feat - Set the build fingerprint
+- Feat - Set the build display value
+- Feat - Set the build host
+- Feat - Set the bootloader version
+- Feat - Set the build time
+- Feat - Set the device language
+- Feat - Set the device region
+- Feat - Configure the time zone ID
+- Feat - Customize the time zone display name
+- Feat - Control automatic time settings
+- Feat - Control automatic time zone selection
+- Feat - Customize the MMS user agent
+- Feat - Set the mobile network type
+- Feat - Set the numeric network operator code
+- Feat - Set the network operator name
+- Feat - Set the network country ISO code
+- Feat - Set the SIM country ISO code
+- Feat - Set the numeric SIM operator code
+- Feat - Set the SIM operator name
+- Feat - Configure the reported SIM state
+- Feat - Configure whether the device reports an ICC card
+- Feat - Set the reported phone count
+- Feat - Configure reported hearing aid support
+- Feat - Configure reported TTY support
+- Feat - Configure world phone capability
+- Feat - Set the reported roaming status
+- Feat - Configure SMS and voice capabilities
+- Feat - Set the reported phone type
+- Feat - Customize basic Android secure settings
+- Feat - Customize secure text-to-speech settings
+- Feat - Customize basic Android system settings
+- Feat - Customize system Bluetooth settings
+- Feat - Customize basic Android global settings
+- Feat - Set the Wi-Fi network name (SSID)
+- Feat - Set the Wi-Fi signal strength (RSSI)
+- Feat - Configure DNS servers
+- Feat - Configure DNS search domains
+- Feat - Configure private DNS
+- Feat - Configure captive portal capability
+- Feat - Set the Android ID as a string
+- Feat - Set the Android ID as a long integer
+- Feat - Set the advertising ID in device settings
+- Feat - Set the advertising ID in Google Play Services
+- Feat - Customize the Wi-Fi MAC address
+- Feat - Customize the Bluetooth MAC address
+- Feat - Keep the app language across sessions
+- Feat - Randomize the IP address
+- Feat - Generate a fresh device profile
+- Feat - View the current device profile
+- Feat - Spoof gallery viewing presence
+- Feat - Spoof reply camera presence
+- Feat - Add the “I Can See You 2” Friend Tracker rule
+- Feat - Add the “I Can See You 3” Friend Tracker rule
+- Feat - Allow hiding the “Can't Login?” overlay
+- Fix - Restore Social tab data for affected accounts
+- Fix - Prevent crashes in the location picker
+
+## v1.6.1
+- Fix - Restore custom frame rates
+- Fix - Apply the selected conversation sound style
+- Fix - Fix automatic reactions during story downloads by removing story thumbnails
+
+## v1.6.0
+- Feat - Play sounds when sending or receiving messages in chat
+- Feat - Add a call metadata notifier
+- Feat - Pin messages locally
+- Fix - Compare resolutions to select the highest-quality media
+
+## v1.5.9
+- Feat - Add call blocking
+- Feat - Unlock the zoom limit
+
+## v1.5.8
+- Fix - Keep spoofed coordinates open when Back dismisses the keyboard
+- Fix - Restore scrolling in the “Can't Login?” dialog
+
+## v1.5.6
+- Feat - Show a “Can't Login?” hint on the login screen
+
+## v1.5.5
+- Feat - Preview stories in the batch download dialog
+- Fix - Restore custom emoji support on all devices
+- Fix - Prevent Auto Skip from stalling on stories
+- Fix - Stop saving stories as .dat files
+
+## v1.5.4
+- Feat - Add in-app changelogs
+- Fix - Restore bulk messaging filters for streaks and non-streaks
+- Fix - Correct the Spoof Coordinates title
+
+## v1.5.3
+- Feat - Mark snaps seen in custom batches or all at once
+- Improve - Refresh dialog animations and add translucency
+- Fix - Prevent crashes when opening settings dialogs from the overlay
+- Fix - Correct the snap preview position
+
+## v1.5.2
+- Feat - Send snaps continuously
+- Fix - Restore snap sending in end-to-end encrypted chats
+
+## v1.5.1
+- Feat - Toggle video splitting in Send Override
+- Fix - Fix video splitting for gallery snaps using Send Override
+
+## v1.5.0
+- Feat - Allow hiding the conversation toolbox
+- Fix - Restore skipping while marking snaps seen on newer Snapchat versions
+
+## v1.4.9
+- Improve - Redesign call confirmation and Mark Snaps as Seen dialogs
+- Fix - Restore forced AMOLED theme on newer Snapchat versions
+
+## v1.4.8
+- Fix - Prevent crashes on affected devices
+- Fix - Restore two-sided call recording on newer Snapchat versions
+- Fix - Restore Accept Key for encrypted chats on newer Snapchat versions
+
+## v1.4.6
+- Fix - Restore half-swipe notifications on newer Snapchat versions
+- Fix - Restore configuration import and export controls when Aphelion is disabled
+
+## v1.4.5
+- Feat - Spoof Snap Score locally
+- Fix - Restore story counters and sources on newer Snapchat versions
+- Fix - Prevent friend feed menu buttons overlapping in group chats
+- Fix - Prevent duplicate Opera Download and Mark Snaps as Seen buttons
+
+## v1.4.1
+- Feat - Mark chats as read from the friend feed menu
+- Fix - Correct the position of story counters and sources
+- Fix - Restore the Better Location overlay icon on newer Snapchat versions
+- Fix - Restore double-tap to mark chats read on newer Snapchat versions
+- Fix - Prevent duplicate Opera Download buttons
+- Fix - Stop the Social tab from reselecting deselected friends
+- Fix - Restore Spotlight creator information
+
+## v1.4.0
+- Fix - Restrict the profile picture download button to relevant pages
+- Fix - Restore Opera downloads and snap read controls on newer Snapchat
+- Fix - Resolve app crashes
+- Fix - Resolve Sync Binder disconnections
+- Fix - Stop unrelated friends appearing in the Social tab
+- Fix - Restore missing US English translations in message previews
+- Fix - Restore display of the original username
+- Fix - Stop snap capture from automatically starting call recording
+- Fix - Restore snap downloads on affected devices
+
+## v1.3.9
+- Improve - Improve ad and metrics blocking
+- Fix - Restore options to hide typing notifications and Bitmoji presence
+- Fix - Resolve additional bugs across the app
+
+## v1.3.8
+- Improve - Update Auto Patcher to JingMatrix LSPatch v0.8
+- Improve - Redesign the Convert Message dialog
+- Fix - Correct the shape of the profile picture download button
+- Fix - Restore movement of the video playback speed slider
+- Fix - Resolve media file picker issues
+- Fix - Resolve REQUEST_NOT_SUCCESSFUL errors during PurrfectSnap updates on affected devices
+
+## v1.3.6
+- Improve - Redesign profile picture downloads and Spotlight comment username dialogs
+- Improve - Replace the profile picture download button with an icon
+- Improve - Redesign the playback slider and saved coordinate buttons
+- Fix - Prevent crashes on affected devices
+- Fix - Correct scroll position handling
+- Fix - Add missing US English translations
+- Fix - Resolve DeadObjectException errors
+
+## v1.3.5
+- Feat - Support Snapchat through v13.81 on PurrfectSnap v1.3.2 and later
+- Feat - Show story sources
+- Improve - Migrate from the libxposed API to YukiHook
+- Improve - Switch to KavaRef
+- Fix - Prevent crashes in the Better Location overlay
+- Fix - Reposition the Better Location icon on newer Snapchat versions
+- Fix - Stop saving snaps when saving is disabled
+- Fix - Correct the chat edit history interface
+- Remove - Drop support for Android 9 and 10
+
+## v1.3.2
+- Improve - Recommend an immediate update for all users
+- Fix - Resolve critical issues
+
+## v1.3.0
+- Feat - Ask for confirmation before resetting PurrfectSnap
+- Feat - Integrate Google Maps
+- Feat - Choose message order for chat exports
+- Feat - Show Spotlight creator information
+- Improve - Support additional translation keys
+- Improve - Replace the wiki with the new website
+- Fix - Correct progress dialogs for bulk actions
+- Fix - Restore story rewatch prevention
+- Fix - Restore location search
+- Fix - Repair story downloads and decryption
+- Fix - Resolve inconsistencies across the app
+- Fix - Restore script support
+- Fix - Stabilize custom emoji support
+- Fix - Restore call recording quality
+
+## v1.2.6
+- Improve - Update all translations for accuracy and quality
+
+## v1.2.5
+- Feat - Detect incompatible processor architectures
+- Feat - Add a download button for chat wallpapers
+- Improve - Refresh the PurrAura indicator
+- Fix - Correct search bar behavior in the overlay
+- Fix - Resolve missing directory errors in Auto Patcher
+- Fix - Supply missing translations
+
+## v1.2.0
+- Feat - Show important announcements in the app
+- Fix - Resolve messaging issues on newer Snapchat versions
+- Fix - Restore the missing About page
+- Fix - Correct Snapchat version instructions
+
+## v1.1.2
+- Feat - Download chat wallpapers
+- Feat - Record both sides of calls
+- Fix - Resolve mapping errors
+- Fix - Restore initialization on ARMv7 devices
+- Fix - Resolve Android 9 compatibility issues
+
+## v1.1.1
+- Fix - Prevent Quick Tiles crashes
+
+## v1.1.0
+- Feat - Add translations
+- Feat - Add an Easter egg
+- Feat - Add Unselect All to the Add Friends dialog
+- Feat - Offer the default folder for cloned installations
+- Feat - Customize colors in the chat export list
+- Feat - Include Message Logger entries in exported chats
+- Feat - Add troubleshooting and setup guides for rooted and non-rooted devices
+- Feat - Download Snapchat automatically on rooted devices
+- Feat - Add an About section
+- Improve - Redesign the remaining interface elements
+- Improve - Make interface elements symmetrical
+- Improve - Redesign the file import screen
+- Improve - Optimize performance throughout the app
+- Fix - Prevent overlapping message previews in French
+- Fix - Correct transparency in the gallery Send Override dialog
+- Fix - Keep Message Logger’s Never setting from resetting to three days
+- Fix - Prevent Auto Patcher crashes on older Android versions
+- Fix - Resolve audio mismatches
+- Fix - Prevent App Lock crashes
+- Fix - Stop the message list from scrolling automatically
+- Fix - Restore the option to disable Bitmoji
+- Fix - Correct interface issues across the app
+- Fix - Prevent Memories export crashes on affected devices
+- Fix - Preserve configuration settings on affected devices
+- Fix - Prevent notification crashes on affected devices
+- Fix - Restore friend suggestions
+- Fix - Fix snaps that could not be saved
+- Fix - Open config.json and update frequency dialogs when clicked
+- Fix - Restore the camera roll limit bypass
+- Fix - Show “No friends found” in bulk messaging
+- Fix - Stop search results from scrolling automatically while typing
+- Fix - Correct the appearance of Quick Tiles
+- Fix - Correct the Friend Tracker sort dialog position
+- Remove - Remove pull-down menu access in favor of Quick Add
+
+## v1.0.0
+- Feat - Publish the initial test release

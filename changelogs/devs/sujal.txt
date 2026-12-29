@@ -246,3 +246,24 @@
 - Remove - Remove the built-in AI assistant
 - Remove - Hide placeholder initials when profile photos are missing
 - Remove - Remove the unused Snapchat version check
+
+## v1.7.0
+- Feat - Add Chat Hold Kill
+- Feat - Spoof the Snapchat+ purchase date
+- Improve - Redesign chat status indicators and make message icons more reliable
+
+## v1.4.5
+- Fix - Resolve processing failures when saving snaps
+
+## v1.3.5
+- Feat - Add a story counter
+
+## v1.3.0
+- Feat - Manage friend requests in bulk
+- Fix - Restore Gemini Auto Reply
+
+## v1.2.5
+- Fix - Correct the Arabic translation
+
+## v1.2.0
+- Fix - Restore snap replay prevention and fix missed voice calls
